@@ -42,37 +42,54 @@ img{max-width:100%;height:auto;display:block}
 </header>
 
 <style>
-.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,40px);padding:30px 0;border-bottom:1px solid var(--rule)}
+.lead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start;gap:clamp(20px,3vw,40px);padding:30px 0;border-bottom:1px solid var(--rule)}
 .lead h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;font-weight:800;margin:0 0 16px}
 .lead p{text-align:justify;hyphens:auto;margin:0 0 14px;font-size:16px}
 .lead figure{margin:0;display:flex;flex-direction:column}
-.lead figure .ph{flex:1;position:relative;min-height:320px;overflow:hidden}
+.lead figure .ph{position:relative;aspect-ratio:540/772;overflow:hidden;background:#d9cfbf}
 .lead figure .ph video,.lead figure .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
 .lead figcaption,figure figcaption{font-size:13px;color:var(--mute);margin-top:6px}
-.route{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--rule)}
-.route li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #c9c8c2;font-size:15px}
-.route b{font-family:"Playfair Display",Georgia,serif}
-.route span{color:var(--mute)}
+.trip{margin-top:20px;border-top:1px solid var(--rule);padding-top:14px}
+.trip h3{font:800 20px/1.2 "Playfair Display",Georgia,serif;margin:0 0 8px}
+.trip ol{list-style:none;margin:0;padding:0;position:relative}
+.trip ol::before{content:"";position:absolute;left:17px;top:22px;bottom:22px;border-left:2px dashed var(--ink)}
+.trip li{position:relative}
+.trip a{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px;align-items:center;padding:5px 0;color:inherit;text-decoration:none;cursor:pointer}
+.trip i{grid-row:span 2;font:900 15px/32px "Playfair Display",Georgia,serif;font-style:normal;width:36px;height:36px;text-align:center;border-radius:50%;background:var(--bg);border:2px solid var(--ink);position:relative}
+.trip b{font:800 17px/1.2 "Playfair Display",Georgia,serif;color:#1c3a8a;text-decoration:underline;text-underline-offset:4px}
+.trip span{font-size:14px;line-height:1.3;color:var(--mute)}
+.trip a:hover i,.trip a:focus-visible i{background:var(--ink);color:#fff}
+.trip a:hover b{color:var(--ink)}
+.trip a:focus-visible{outline:2px solid #1c3a8a;outline-offset:2px}
+.resume{display:inline-block;margin:16px 0 0;font:700 16px/1.2 "Playfair Display",Georgia,serif;color:#fff;background:var(--ink);padding:12px 16px;text-decoration:none}
+.resume:hover{background:#1c3a8a}
 .draft{margin:34px 0 8px;padding:16px 20px;background:#e3e1da;border:1px solid var(--rule);border-top:4px solid var(--rule);font-size:15.5px;line-height:1.55}
 .draft b{display:block;font:800 19px/1.2 "Playfair Display",Georgia,serif;margin-bottom:6px}
 .draft p{margin:0 0 6px;text-align:left}.draft p:last-child{margin:0}
 .q{text-decoration:underline dotted var(--q) 2px;text-underline-offset:4px;cursor:help}
-@media(max-width:600px){.lead{grid-template-columns:minmax(0,1fr)}.lead figure .ph{flex:none;aspect-ratio:4/3;min-height:0}}
+@media(max-width:600px){.lead{grid-template-columns:minmax(0,1fr)}.lead figure{max-width:420px}}
 </style>
 <section class="wrap" lang="uk">
  <div class="lead">
   <div>
    <h2>«В ноябре месяце 1912 года задумал я уехать на заработки в Америку»</h2>
    <p>Так починається перший зошит. Молодий хлопець із села на Київщині вмовляє батьків відпустити його за океан. Батько позичає гроші, агент оформлює шифкарту, і він їде через Казатин до порту Лібава. Звідти пароплав «Росія» везе його через Атлантику до Нью-Йорка. Записи закінчуються в Клівленді, де він винаймає кімнату й шукає роботу.</p>
-   <ol class="route">
-    <li><b>Рідне село</b><span>збори, сповідь, прощання</span></li>
-    <li><b>Казатин → Лібава</b><span>потяг, чекання пароплава</span></li>
-    <li><b>Атлантика</b><span>пароплав «Росія», Данія, Галіфакс</span></li>
-    <li><b>Нью-Йорк → Клівленд</b><span>потяг до штату Огайо</span></li>
-   </ol>
+  <div class="trip" aria-label="Маршрут подорожі">
+  <h3>Маршрут</h3>
+  <ol>
+   <li><a href="#ch-1"><i>1</i><b>Рідне село</b><span>Київщина, збори й прощання</span></a></li>
+   <li><a href="#p-117"><i>2</i><b>Казатин</b><span>потяг, пересадка</span></a></li>
+   <li><a href="#ch-117"><i>3</i><b>Лібава</b><span>порт, чекання пароплава</span></a></li>
+   <li><a href="#p-133"><i>4</i><b>Данія</b><span>пароплав «Росія» бере вугілля</span></a></li>
+   <li><a href="#ch-160"><i>5</i><b>Галіфакс</b><span>Канада, зупинка</span></a></li>
+   <li><a href="#ch-167"><i>6</i><b>Нью-Йорк</b><span>Статуя Свободи, Елліс</span></a></li>
+   <li><a href="#ch-203"><i>7</i><b>Клівленд</b><span>Огайо, кінець записів</span></a></li>
+  </ol>
+ </div>
   </div>
   <figure><div class="ph"><video src="portrait.mp4" poster="portrait_poster.jpg" autoplay muted loop playsinline aria-label="Ожилий портрет Каленика Никитовича" width="540" height="772"></video></div><figcaption>Каленик Никитович. Відновлене й ожилене фото.</figcaption></figure>
  </div>
+ <a id="resume" class="resume" href="#" hidden>Продовжити читання з позначки</a>
 </section>
 
 <style>
@@ -80,7 +97,7 @@ nav.toc{border-bottom:6px solid var(--rule);background:var(--bg)}
 nav.toc .scroll{display:flex;gap:0;padding:6px 0}
 nav.toc .lbl{flex:none;display:inline-flex;align-items:center;min-height:44px;padding-right:14px;font-size:14px;color:var(--mute);white-space:nowrap}
 nav.toc a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;color:#1c3a8a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;font:700 15px/1 "Playfair Display",Georgia,serif;white-space:nowrap;border-right:1px solid #b9b8b2;cursor:pointer}
-nav.toc a:hover{background:#141414;color:#fff;text-decoration:none}
+nav.toc a:hover,nav.toc a.on{background:#141414;color:#fff;text-decoration:none}
 nav.toc a:focus-visible{outline:2px solid #1c3a8a;outline-offset:-2px}
 @media(min-width:900px){nav.toc{position:sticky;top:0;z-index:5}}
 </style>
@@ -98,18 +115,42 @@ div.pg{display:block;margin:10px 0;vertical-align:baseline;font-size:12px}
 main p.note{font-size:14px;color:var(--mute);text-align:left}
 main p.fn{font-size:14px;color:var(--mute);border-top:1px solid #b9b8b2;padding-top:6px;text-align:left}
 main s{color:var(--mute)}
-.fig{margin:22px 0 26px}
-.fig img{width:100%;height:auto;filter:grayscale(1) contrast(1.05)}
-.fig.hist img{filter:sepia(.35) contrast(1.02)}
-.fig figcaption a{color:#1c3a8a}
+.fig{width:min(260px,44%);margin:6px 0 14px;position:relative;z-index:2}
+.fig.r{float:right;margin-left:22px}.fig.l{float:left;margin-right:22px}
+.fig a.zoom{display:block;position:relative;cursor:zoom-in;border:1px solid var(--rule);background:#fff;padding:4px}
+.fig a.zoom img{width:100%;height:auto}
+.fig a.zoom::after{content:"⤢";position:absolute;right:8px;bottom:8px;width:28px;height:28px;font:16px/28px system-ui,sans-serif;text-align:center;background:rgba(20,20,20,.78);color:#fff}
+.fig a.zoom:hover{outline:2px solid #1c3a8a}
+.fig figcaption{font-size:13px;line-height:1.4;text-align:left}
+.fig .src{display:block;margin-top:2px}.fig figcaption a{color:#1c3a8a}
+main h2,main h2.nb,.letter{clear:both}
+@media(max-width:480px){.fig{width:46%}.fig.r{margin-left:14px}.fig.l{margin-right:14px}}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 64px 20px}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;object-fit:contain}
+.lb p{color:#ddd;font-size:15px;margin:12px 0 0;text-align:center;max-width:70ch}
+.lb button{position:absolute;background:none;border:0;color:#fff;font:32px/1 system-ui,sans-serif;width:52px;height:52px;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.15)}
+.lb .x{top:8px;right:8px}.lb .pv{left:6px;top:50%;margin-top:-26px}.lb .nx{right:6px;top:50%;margin-top:-26px}
+@media(max-width:600px){.lb{padding:56px 8px 16px}.lb .pv,.lb .nx{top:auto;bottom:8px}}
+main .col p{position:relative}
+.bm{position:absolute;left:-44px;top:0;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border:0;background:none;color:var(--mute);cursor:pointer;opacity:0;transition:opacity .15s}
+main .col p:hover>.bm,.bm:focus-visible,p.tap>.bm{opacity:1}
+.bm:hover{color:#1c3a8a}
+p.mark{box-shadow:-14px 0 0 -10px #1c3a8a}
+p.mark>.bm{opacity:1;color:#1c3a8a}
+.mk{display:block;font:700 12px/1.2 system-ui,-apple-system,sans-serif;color:#1c3a8a;margin:0 0 4px;letter-spacing:.02em;text-transform:uppercase}
+@media(max-width:820px){.bm{left:auto;right:-6px;top:-30px}main .col p:hover>.bm{opacity:0}p.tap>.bm,p.mark>.bm{opacity:1}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;font-size:15px;z-index:40}
+.toast[hidden]{display:none}
 .letter{margin:34px 0;padding:22px clamp(14px,3vw,28px);background:#e3e1da;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule)}
 .letter h3{font-size:26px;font-weight:800;margin:0 0 12px}
 .letter p{text-align:left;font-size:15.5px}
 </style>
 <main class="wrap"><div class="col">
 <aside class="draft" lang="uk" role="note"><b>Чернетка розшифровки</b><p>Текст передано так, як написав автор: його слова, українські звороти й правопис.</p><p>Слова, <span class="q">підкреслені пунктиром</span>, не вдалося розібрати точно. Вони можуть бути прочитані з помилками.</p><p>Дрібні сірі позначки «с.» показують, де в зошиті починається нова сторінка.</p></aside>
-<h2 id="ch-1">Путь к осуществлению мечты</h2><figure class="fig" lang="uk"><img src="page1.jpg" alt="Перша сторінка рукопису" width="700" height="1079" loading="lazy"><figcaption>Перша сторінка першого зошита.</figcaption></figure>
-<p><span class="pg" id="p-1">с. 1</span>В ноябре месяце 1912 года задумал я уехать на заработки в Америку.</p>
+<h2 id="ch-1">Путь к осуществлению мечты</h2>
+<figure class="fig r" lang="uk"><a href="scan_page1.jpg" class="zoom" data-cap="Перший зошит, сторінка 1: «Путь к осуществлению мечты»."><img src="scan_page1_s.jpg" alt="Перший зошит, сторінка 1: «Путь к осуществлению мечты»." loading="lazy"></a><figcaption>Перший зошит, сторінка 1: «Путь к осуществлению мечты».</figcaption></figure><p><span class="pg" id="p-1">с. 1</span>В ноябре месяце 1912 года задумал я уехать на заработки в Америку.</p>
 <p>Когда бывало раньше скажу слово отцу за Америку, то он как крикнет на меня: „Ишь ты, что задумал в своей дурной голове! Поехать в Америку?... Захотела <span class="q" title="Слово читается неуверенно">гиря</span> <span class="q" title="Слово читается неуверенно">кисличек</span> — так и ты в Америку задумал. А ведь об этом не подумаешь, что я нездоров, часто болею. Мать наша также уже от работы измучилась, что одна теперь ходит нездоровая, а работать-то кому-то надо. А кто будет работать? — Паша ещё <span class="pg" id="p-2">с. 2</span>маленькая, Серёжка — к гусям: попасёт да и всё. С него спрос ещё мал. На тебя вся надежда наша. Надо работать, а не будешь работать, то с голода умрёшь. А ты взял себе в голову Америку. Есть какие-то лошадки и кусок земли — старайся, работай да ешь кусок хлеба и то не крошки. Да молись господу богу — проси здоровья. Вот это тебе есть и Америка"...</p>
 <p>— Нет, папа, так-то оно так, но поехать в Америку я очень хочу и прошу вас и мать — отпустите меня не на долго: я побуду хотя бы один год, а потом приеду домой. Заработаю денег да и приеду. Вот сами смотрите — в наше село приезжали <span class="pg" id="p-3">с. 3</span>ребята из Америки: костюмы на них какие-то синие, в шляпах фетровых, в добротных ботинках, при часах с повязанными на шее галстуками да ещё чем-то душистым обрызгиваются. Как выйдет — то на него всё село смотрит... Вот Федор приехал: был там 2 года, привёз 2 сундука (скрыни): — костюмы, ботинки, а нижнего белья — я знаю сколько!.. Материю на ситцевые рубашки целую колоду. Был я у него дома, то видел много он портретов (фотографий) из себя красивого привёз. Привёз двое часов, которые сами на столе стоят и денег; вот уже вторая неделя как к нему ходят его родственники.</p>
 <p><span class="pg" id="p-4">с. 4</span>Пьют водку да идут селом поют аж луг шумит. И что же тот Федор?, совсем слабее против меня. Он рассказывал: работал в лесу, на строительстве железной дороги. Говорил мне, что поедет обратно. Я его спросил зачем он приезжал, а он отвечал, что соскучился о родственниках и селе. Спрашивал где можно подобрать хорошую корову молочную — родителям хочет купить. Вот, что, отец, Америка! В Америке доллары, а у нас рубли, а когда едешь домой, то на таможне платят за американского доллара нашими, русскими деньгами — 2 рубля. А он говорит, что зарабатывал в день 2 доллара это наших 4 рубля.</p>
@@ -505,8 +546,8 @@ main s{color:var(--mute)}
 <p><span class="pg" id="p-123">с. 123</span>Перенёс я свои досчатые нары ближе к дяде Кузьме. Через пару дней повели всех женщин человек 50 к врачу на проверку глаз. По возвращении от врача дядина Арина сообщила, что доктор велел ей подлечить с неделю глаза. Возмутился дядя и говорит: „вынужден обождать". Итак побыл я в г. Либаве и, наконец, в часов 10 утра явился агент и говорит:</p>
 <p>— Сегодня в часов 6 вечера отходит пароход „Россия". Ребята, приготовляйтесь, пойдём на портовую таможню получать заграничные паспорта <span class="pg" id="p-124">с. 124</span>и с богом — в дорогу. Вышли мы из этого здания, мужчины вперёд по 4 человека в ряд выстроились, а женщины за ними. Провели в порт по одному подходить начали, получать губернский заграничный паспорт. По получении паспортов выпустили нас на передний ход к пароходу. Стоит пароход, очень большой, толстыми цепями прикреплён к стальным столбам. На палубу вышло судовое начальство, матросы; смотрят все на нас эмигрантов.</p>
 <p><span class="pen">заголовок карандашом вверху стр. 125</span></p>
-<h2 id="ch-125">Посадка на пароход «Россия»</h2><figure class="fig" lang="uk"><img src="ship.jpg" alt="Сторінка рукопису про посадку на пароплав" width="610" height="910" loading="lazy"><figcaption>Сторінка 125: посадка на пароплав «Росія».</figcaption></figure>
-<p><span class="pg" id="p-125">с. 125</span>По приставному мостку начали погружаться на пароход, а матросы — разводить людей по трюмам. Мужчин отдельно, а женщин отдельно. Мне попала кровать в самом носу парохода. Положил я свой мешок под кровать, смотрю у изголовья что-то лежит. Взял, развернул — спасательные пробки на поясе. Матрос забил какой-то трубой. Вышел я на палубу, а на пристани полно народу собралось и старых, и молодых и малых — очень много. После размещения на палубу вышло много пассажиров, что скоро палуба была заполнена.</p>
+<h2 id="ch-125">Посадка на пароход «Россия»</h2>
+<figure class="fig l" lang="uk"><a href="scan_ship.jpg" class="zoom" data-cap="Зошит, сторінки 124–125: посадка на пароплав «Росія»."><img src="scan_ship_s.jpg" alt="Зошит, сторінки 124–125: посадка на пароплав «Росія»." loading="lazy"></a><figcaption>Зошит, сторінки 124–125: посадка на пароплав «Росія».</figcaption></figure><p><span class="pg" id="p-125">с. 125</span>По приставному мостку начали погружаться на пароход, а матросы — разводить людей по трюмам. Мужчин отдельно, а женщин отдельно. Мне попала кровать в самом носу парохода. Положил я свой мешок под кровать, смотрю у изголовья что-то лежит. Взял, развернул — спасательные пробки на поясе. Матрос забил какой-то трубой. Вышел я на палубу, а на пристани полно народу собралось и старых, и молодых и малых — очень много. После размещения на палубу вышло много пассажиров, что скоро палуба была заполнена.</p>
 <p><span class="pg" id="p-126">с. 126</span>Вскорости вышел судовой духовой оркестр и начали играть похоронный марш. Матросы принялись снимать цепи из стальных столбов. Подняли мостик, а народ на пристани столпился в одном месте и начали махать нам: кто платком, кто рукой. Вокруг плач, крик, слезы... как на пароходе, так и на пристани — одинаково. Также и мне чего-то стало не по себе и начали литься слезы, а музыка продолжала играть похоронный марш как-то жалобно слушать.</p>
 <p><span class="pg" id="p-127">с. 127</span>Пароход пошевелился, сильно заревел, зазвонили звонки и помаленьку начал отплывать от стен пристани. Мало, помало, отошёл. Люди, стоящие на пристани становятся всё меньшими и меньшими, а позже совсем из вида скрылись как будто в какой-то яму. А наша „Россия" всё выше и выше на воде морской подымается. Прощайте наши родимые места, родная сторона Россия! Плывёт пароход тихо, тихонько немного покачиваясь на волнах.</p>
 <p><span class="pg" id="p-128">с. 128</span>На палубе люди прохаживаются, настроение приподнятое, радостное. На пароходе большой зал, в котором стоят длинные столы, а около них лавочки прикованные к железным столбикам, рядом находится матросская кухня; длинный коридор выходит на палубу. Матросы шутят, посмеиваясь, развлекая едущих пассажиров. Внизу слышен шум и стук машины. Из палубы вокруг не видно ничего кроме воды и прекрасного голубого неба; <span class="pg" id="p-129">с. 129</span>катятся волны одна на другую. Так я познакомился с палубой и залом. В углу зала есть маленький буфетик, где продаются красные сладкие яблоки, папиросы, конфеты, орехи, сладкий напиток и другое. Погулял я везде — по палубе, залу и думаю: „пойду к своей кровати". Лёг, вытащил из под головы спасательный пояс, который напоминает шнурами сложенные вместе и обшитые крепкой материей. Рассматриваю и не разберу для чего и как им пользо- <span class="pg" id="p-130">с. 130</span>ваться. Спрашиваю у рядом лежащего со мной на кровати человека: — Что это такое и к чему? Он засмеялся и говорит:</p>
@@ -591,8 +632,8 @@ main s{color:var(--mute)}
 <p>— Эх ты, мелко плаваешь. В Америке узнаешь больше, а здесь мы малограмотные да и не стоит об этом говорить. Когда пройдём железные ворота, там можно будет побеседовать о нашей России, а сейчас мы эмигранты, чтобы не попасть нам в арестанты. Понял?</p>
 <h2 id="ch-155">Случай на пароходе</h2>
 <p><span class="pg" id="p-155">с. 155</span>Прозвенел звонок на ужин и на этом разошлись; кто на ужин, а кто на бок — спать. Беседа эта на меня произвела большое впечатление и, кажется, что слушал бы целые сутки. Пошёл в столовую, сел около одних ребят и смотрю как они играют в карты, играли в „<span class="q" title="Слово читается неуверенно">возэ</span>". <span class="pen">карандашом: «<span class="q" title="Слово читается неуверенно">Ид на пароходе</span>...»</span> И, кажется, что время шло и было всё благополучно, но эта зловещая тишина на пароходе и занятость пассажиров оказались обманчивыми: в часов 10 вечера, когда над нашим пароходом нависла тёмная тьма прогремел сильнейший выстрел.</p>
-<section class="letter" id="letter"><h3 lang="uk">Вкладений аркуш «№ 3»</h3><figure class="fig" lang="uk"><img src="letter.jpg" alt="Вкладений аркуш" width="900" height="674" loading="lazy"><figcaption>Вкладений аркуш «№ 3».</figcaption></figure>
-<p class="note"><span class="pen">Окремий старий аркуш, інший почерк, без розділових знаків. Позначений «№ 3». Текст передано рядок у рядок, як написано, без виправлення правопису.</span></p>
+<section class="letter" id="letter"><h3 lang="uk">Вкладений аркуш «№ 3»</h3>
+<figure class="fig r" lang="uk"><a href="scan_letter.jpg" class="zoom" data-cap="Вкладений аркуш «№ 3» поверх зошита."><img src="scan_letter_s.jpg" alt="Вкладений аркуш «№ 3» поверх зошита." loading="lazy"></a><figcaption>Вкладений аркуш «№ 3» поверх зошита.</figcaption></figure><p class="note"><span class="pen">Окремий старий аркуш, інший почерк, без розділових знаків. Позначений «№ 3». Текст передано рядок у рядок, як написано, без виправлення правопису.</span></p>
 <p>№ 3 Я примерял куртку кепочку рубашку<br>все харашо так сколько будеть стоить вся та<br>мурека 16 доларов 54 центов я достал деньги<br>и уплатил завернули мене в бумажной язик<br>тонькой вировочкой обвязали и я под мишку<br>пошли на квортиру пришли на квортиру я переоде-<br>лся в новой куртючика рубашка завязали мене<br>гальстучок кепка хароша вот тепер похота<br>на американского бойза можна и в театра<br>и музик пікчер на ведман посмотреть от в нашей<br>руськой одежи смотрять як на яке диво<br>и мы пошли из жиной на город в даунтан дома высоки<br>по 10 етажей и больше и пече ширь кари одна за<br>другой проходять стоить чорной из какого<br>то маралу полицмен и женщина с <span class="q" title="Слово читается неуверенно">шашко подня</span><br>той стоить высоко метров 10 ето называють<br>американця публик сквер магазины большие<br>май компани бейнус компани всемагазини компани<br>разны называются ну зайдем в музик пікчер<br>10 центов тикеть зашили музика грасть<br>народа польно польно одни уседають други прихо<br>дять картина ковбой как скот в степях ое<br>ви насають как вировкой биков ловить<br>на лошадях ничего интересно посмотреть<br>али правда так чорт его знаеть итак<br>целий день простаудыш ми по городу на утро<br>в 6 часов ребята посхачивали и до роботи<br>спешать а я лежу под одеялой теплой перин<br>кой харашо. и же усе розошлись на работу<br>я встав помилься похожаю по комнате<br>и дума душу гонить а дума и чорт ги<br>е догонить хозяйка говорит не скучайте<br>вот дихнете сидеак у а то пойдете<br>где под шапу может як раз</p>
 <p><span class="pen">Слово «тикеть» і рядок «целий день простаудыш ми по городу» підкреслені в аркуші.</span></p>
 <p><span class="pen">Примітка розшифровувача: цей аркуш є чернеткою стор. 239–242 другого зошита. Важкі місця аркуша збігаються з чистовиком: «простаудыш ми» = «промарудили мы», «ведман» = «Вудлан», «даунтан» = «домтан», «<span class="q" title="Слово читается неуверенно">шашко подня той</span>» = «поднятая статуя», «дихнете сидеак у» = «отдохнете с недельку», «май компани бейнус компани» = «Май Компани, бейлис компани». В самому аркуші літери залишено так, як написано.</span></p>
@@ -608,16 +649,16 @@ main s{color:var(--mute)}
 <p>— А Америку когда будем встречать?</p>
 <p>— После Галифакса.</p>
 <p><span class="pen">заголовок карандашом вверху стр. 160</span></p>
-<h2 id="ch-160">Галифакс</h2><figure class="fig hist" lang="uk"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Halifax_Waterfront_1917_LOC.jpg?width=1400" alt="Набережна Галіфакса, 1917 рік." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"><figcaption>Набережна Галіфакса, 1917 рік. Джерело: <a href="https://commons.wikimedia.org/wiki/File:Halifax_Waterfront_1917_LOC.jpg">Library of Congress, Wikimedia Commons</a>.</figcaption></figure>
-<p><span class="pg" id="p-160">с. 160</span>Море как будто успокоилось. Вдруг неожиданно толкнул меня мой матрос-собеседник:</p>
+<h2 id="ch-160">Галифакс</h2>
+<figure class="fig r" lang="uk"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Halifax_Waterfront_1917_LOC.jpg?width=2000" class="zoom" data-cap="Набережна Галіфакса, 1917 рік."><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Halifax_Waterfront_1917_LOC.jpg?width=520" alt="Набережна Галіфакса, 1917 рік." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"></a><figcaption>Набережна Галіфакса, 1917 рік. <span class="src">Джерело: <a href="https://commons.wikimedia.org/wiki/File:Halifax_Waterfront_1917_LOC.jpg">Library of Congress, Wikimedia Commons</a>.</span></figcaption></figure><p><span class="pg" id="p-160">с. 160</span>Море как будто успокоилось. Вдруг неожиданно толкнул меня мой матрос-собеседник:</p>
 <p>— Смотри, — говорит, — смотри вот в эту сторону. Видишь летучую рыбку? Правильно, длинная, белосеребристая время от времени отрывается от воды и пролетев примерно саженей 25 снова погружается в воду. Проходит минута 5-10 опять повторяет свой полёт... Интересно было смотреть на серебристую летучую рыбку. Прошли сутки, на вторые вечером подплыли к какому-то высокому скалистому берегу. Далеко от видневшегося берега остановился <span class="pg" id="p-161">с. 161</span>пароход, опустив у воду якорь. Город освещали электрические огни в утренней темноте ночи, видны вдали дымящие трубы заводов; на воде плавают баржи, небольшие суда проходят обгоняя один другого. Город виден как-то окутанным в предутренний туман, когда начало хорошо рассветать можно было рассмотреть закопчённые тёмные дома, расположенные на горной местности города, местность очень гористая. Видно движение маленьких трамваев. С моря город выглядит каким-то печальным и бедным.</p>
 <p><span class="pg" id="p-162">с. 162</span>Целую ночь и утро шла погрузка на пароход угля. Утром, когда уже совсем рассвело и солнце начало подыматься вверх, освещая наступающий день к пароходу на маленьких одноместных лодочках начали подплывать мальчики с возгласами: „apple¹"... „ten cent²" К корзинке привязана длинная веревочка на конце которой прикреплён кусок железа; из лодки бросают веревку с железком на палубу, а на палубе покупатель подхваты-</p>
 <p class="fn">¹ Apple — яблок, ² ten cent — 10 центов. <span class="pen">сноска автора</span></p>
 <p><span class="pg" id="p-163">с. 163</span>вает веревочку и тянет корзинку с яблоками на палубу. Выбрав из корзинки яблоки пассажиры ложат в неё деньги и опускают обратно. За короткое время к пароходу подплыло лодочек 20. Одни продавали яблоки, другие — шоколад, газеты. На палубу вышло много пассажиров, покупали что, кто желает. Итак, наша стоянка длилась целые сутки под Галифаксом. На вторые сутки прогудел громким гудком наш пароход и начал двигаться дальше, в морское пространство. Из лодок мальчики машут <span class="pg" id="p-164">с. 164</span>платочками, руками провожая возгласами: „good bay, good bay"... Через пару часов не стало видно с борта парохода тёмного, жалкого, скалистого порта Галифакса. Не знаю каким он есть, но с моря он мне показался очень бедным, грязным, скалистым местечком. На третьи сутки после нашего отплытия от Галифакса пассажиры <s>как</s> начали между собой говорить, что наш пароход „Россия" будет встречать американская свобода... Это так называется памятник на океане, и через пару часов</p>
 <h2 id="ch-165">Статуя Свободы</h2>
 <p><span class="pg" id="p-165">с. 165</span>после встречи подплывём к американскому порту Нью-Йорку (New York). На 3 сутки в часов 10 утра много людей вышли на палубу и все обратили свои взгляды в сторону, где стоит высокий памятник женщины держащей в протянутой <span class="pen">карандашом на пустой части страницы, перечёркнуто: «<span class="q" title="Слово читается неуверенно">Россия — Палестина</span> <span class="q" title="Слово читается неуверенно">1912 г.</span>»</span> <span class="pg" id="p-166">с. 166</span>руке факел по направлению движения парохода. На памятнике написано: „Свобода — Leyberte". <span class="pen">так у автора; англ. Liberty</span> На голове какой-то венок с острыми шпилями. Солнце поднялось уже высоко, на палубе оживление. Последовал приказ капитана: всем войти в столовую. Народ вышел, вышло начальство парохода и у выхода на палубу начали проверять паспорта, обменяли деньги русские на американские доллары, за 100 рублей дали 49 долларов мне. Было объявлено кто имеет</p>
-<h2 id="ch-167">Нью-Йорк</h2><figure class="fig hist" lang="uk"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Immigrants,_Ellis_Island_LCCN2012646353.jpg?width=1400" alt="Іммігранти на острові Елліс, Нью-Йорк, близько 1910 року." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"><figcaption>Іммігранти на острові Елліс, Нью-Йорк, близько 1910 року. Джерело: <a href="https://commons.wikimedia.org/wiki/File:Immigrants,_Ellis_Island_LCCN2012646353.jpg">Library of Congress, Wikimedia Commons</a>.</figcaption></figure>
-<p><span class="pg" id="p-167">с. 167</span>чистое бельё — переменить, переодеться. Я пошёл, переоделся, обул ботинки, то же самое делали многие пассажиры. Вышли на палубу, через несколько времени вышел пароходный духовой оркестр. <span class="pen">карандашом: «см. стр. 124»</span></p>
+<h2 id="ch-167">Нью-Йорк</h2>
+<figure class="fig l" lang="uk"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Immigrants,_Ellis_Island_LCCN2012646353.jpg?width=2000" class="zoom" data-cap="Іммігранти на острові Елліс, Нью-Йорк, близько 1910 року."><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Immigrants,_Ellis_Island_LCCN2012646353.jpg?width=520" alt="Іммігранти на острові Елліс, Нью-Йорк, близько 1910 року." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"></a><figcaption>Іммігранти на острові Елліс, Нью-Йорк, близько 1910 року. <span class="src">Джерело: <a href="https://commons.wikimedia.org/wiki/File:Immigrants,_Ellis_Island_LCCN2012646353.jpg">Library of Congress, Wikimedia Commons</a>.</span></figcaption></figure><p><span class="pg" id="p-167">с. 167</span>чистое бельё — переменить, переодеться. Я пошёл, переоделся, обул ботинки, то же самое делали многие пассажиры. Вышли на палубу, через несколько времени вышел пароходный духовой оркестр. <span class="pen">карандашом: «см. стр. 124»</span></p>
 <p><span class="pen">Далі на цій сторінці інший почерк: інша ручка, похилий.</span></p>
 <p>На палубе народа — протиснуться невозможно — очень много. Стоял ясный погожий день, солнце своими яркими лучами освещало лица людей и окружающую обстановку парохода. Музыка играет марш, — все радостные благополучному прибытию то в одном, то в другом месте слышатся смех, шутки. Много на палубу вышло детей, женщин. Вот впереди начали показываться высокие возвышения местами местности нагромождена. Чем ближе подплываем то всё становится виднее, отчётливее. Уже видны автомашины идущие в разных стороны. <span class="pen">карандашом: «Нью-Йорк — порт»</span> Много стоит пароходов у причала и каждый из них стоит <span class="pg" id="p-168">с. 168</span>как лошадь у стойла. Пристань очень длинная. На пристани стоят американцы, плещут в ладоши, а пароход наш всё ближе и ближе с каждой минутой подходит к пристани. Вот подплыли к самой стенке и матросы сейчас же канаты, закинув за железные столбы начали пришвартовывать пароход. Пароход остановился как вкопанный. Из парохода, из пристани узнают своих встречаемых. Вокруг крик, шум, — целая неразбериха. Из пристани узнают своих родных на пароходе, из парохода также узнают. Из парохода на пристань не выпускают никого.</p>
 <p><span class="pg" id="p-169">с. 169</span>Из пристани на пароход поднялось человек 6 полицейских. Огромные, широкоплечие, весом пудов по 5 — 6 мужчины. По обе стороны лесенки матросы встали и помаленьку начали люди сходить на пристань. Здесь где-то появился вдруг какой-то молодой человек и по-русски говорит: „За мной, ребята, идите!" Привёл нас в большую дежурную станцию и распорядился стать нам в ряд.</p>
@@ -681,9 +722,9 @@ main s{color:var(--mute)}
 <p>— Они живут на окраине города, негры в Америке в таком положении находятся, как тебе сказать, как в России даже ещё хуже на много хуже евреи. Евреи в России занимаются по местечкам торговлей, а в крупных городах их мало видно. (Продолжение см. общую тетрадь № 2.<br>См. стр. 146 (Общая тетрадь М. Горький))</p>
 <div class="pg">с. 189 — зміст першого зошита</div>
 <p>1. Путь к осуществлению мечты — стр. 1. Молодёжный вечер — стр. 13 2. Разговор у мельницы — 32. Должники Клепацкого — 44 3. Приезд Кузьмы и его встреча с <span class="q" title="Слово читается неуверенно">родными</span> — 57; 69 4. Подготовка к отъезду<br>5. Посещение <span class="q" title="Слово читается неуверенно">родственников</span> <span class="q" title="Слово читается неуверенно">Кузьмы</span> — 89<br>6. Исповедь — стр. 83<br>7. Прощание с друзьями — стр. 109<br>7а. Либава — стр. 117. 7б. Океан — стр. 135<br>7в. ЧП на пароходе... — стр. 155<br>8. Заход „России" в порт Галифакс — 159 / 160 9. Встреча с американским памятником „Свобода" — 165 10. Нью-Йорк — порт — стр. 167<br>11. Поезд на Кливленд Огайо — стр. 180<br>12. Встреча с Кливландом — стр. 203<br>(см. вторую общую тетрадь — продолжение)</p>
-<h2 class="nb" id="nb2" lang="uk">Зошит другий</h2><figure class="fig" lang="uk"><img src="title.jpg" alt="Титульний аркуш другого зошита" width="710" height="830" loading="lazy"><figcaption>Титульний аркуш другого зошита.</figcaption></figure>
+<h2 class="nb" id="nb2" lang="uk">Зошит другий</h2>
 <div class="pg" lang="uk">титульний аркуш</div>
-<p>Каленик Никитович Дыбкалюк</p>
+<figure class="fig l" lang="uk"><a href="scan_title.jpg" class="zoom" data-cap="Титульний аркуш другого зошита: «Эмигрант»."><img src="scan_title_s.jpg" alt="Титульний аркуш другого зошита: «Эмигрант»." loading="lazy"></a><figcaption>Титульний аркуш другого зошита: «Эмигрант».</figcaption></figure><p>Каленик Никитович Дыбкалюк</p>
 <p><b>Эмигрант</b></p>
 <p>(воспоминания покойного о своём путешествии в Соединённые Штаты Америки...)</p>
 <p>Продолжение <span class="pg" id="p-189">с. 189</span><span class="pen">карандашом: «Продолжение стр. 188 (146)»</span></p>
@@ -725,8 +766,8 @@ main s{color:var(--mute)}
 <p><span class="pg" id="p-202">с. 202</span>— Да, да я вам советую настоятельно не тосковать, всё будет хорошо. ... Через несколько минут в вагон вошёл негр. Носит маленький ящичек и приговаривает: „... Choom cam, sigaret, shocolad..."¹ („... чум кам сигарет, шоколад) — и ушёл в следующий вагон. Нетмножко я прилёг на мягком сидении и незаметно для себя как уснул... Сквозь сон слышу кондуктор прошёл по вагону и что-то Вере сказал. Что он сказал, то она не поняла, а из всего им сказанного</p>
 <p class="fn">¹ Choom cam, sigaret, shocolad — жевательная губка, папиросы, шоколад... <span class="pen">сноска автора; англ. chewing gum</span></p>
 <p class="note"><span class="pen">заголовок над строкой на стр. 203</span></p>
-<h2 id="ch-203">Встреча с Кливлендом</h2><figure class="fig hist" lang="uk"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Public_Square_1912_-_Cleveland,_Ohio.jpg?width=1400" alt="Площа Public Square у Клівленді, 1912 рік." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"><figcaption>Площа Public Square у Клівленді, 1912 рік. Джерело: <a href="https://commons.wikimedia.org/wiki/File:Public_Square_1912_-_Cleveland,_Ohio.jpg">Wikimedia Commons</a>.</figcaption></figure>
-<p><span class="pg" id="p-203">с. 203</span>поняла одно слово: Клевланд. Я поднялся и начал смотреть в окно вагона. Впереди идущего поезда видно приближающиеся огни электрического света... Поезд видно приближается к какому-то городу и, наконец, въехав в город мчится по городу. По сторонам видны множество заводов. Наконец, поезд остановился. ... К нам подошёл кондуктор, смеётся и говорит: „Клевланд сити!" Сошли мы с Верой в станцию. Вокзал маленький, в вокзале пассажиров мало — человек четыре. Похаживают по помещению, курят <span class="pg" id="p-204">с. 204</span>большие толстые сигары. Присели мы на стоявшую у стены скамейку со своими мешками. Куда будешь идти?<br>Ночь.</p>
+<h2 id="ch-203">Встреча с Кливлендом</h2>
+<figure class="fig r" lang="uk"><a href="https://commons.wikimedia.org/wiki/Special:FilePath/Public_Square_1912_-_Cleveland,_Ohio.jpg?width=2400" class="zoom" data-cap="Площа Public Square у Клівленді, 1912 рік."><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Public_Square_1912_-_Cleveland,_Ohio.jpg?width=520" alt="Площа Public Square у Клівленді, 1912 рік." loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true"></a><figcaption>Площа Public Square у Клівленді, 1912 рік. <span class="src">Джерело: <a href="https://commons.wikimedia.org/wiki/File:Public_Square_1912_-_Cleveland,_Ohio.jpg">Wikimedia Commons</a>.</span></figcaption></figure><p><span class="pg" id="p-203">с. 203</span>поняла одно слово: Клевланд. Я поднялся и начал смотреть в окно вагона. Впереди идущего поезда видно приближающиеся огни электрического света... Поезд видно приближается к какому-то городу и, наконец, въехав в город мчится по городу. По сторонам видны множество заводов. Наконец, поезд остановился. ... К нам подошёл кондуктор, смеётся и говорит: „Клевланд сити!" Сошли мы с Верой в станцию. Вокзал маленький, в вокзале пассажиров мало — человек четыре. Похаживают по помещению, курят <span class="pg" id="p-204">с. 204</span>большие толстые сигары. Присели мы на стоявшую у стены скамейку со своими мешками. Куда будешь идти?<br>Ночь.</p>
 <p>— Посидим до утра здесь на станции, а утром будем искать по городу к кому мы едем. Просидели мы в молчании и раздумьи о завтрашнем дне минут 15-20. Вошёл в станцию полицман из выкрашенной в коричневый цвет палочкой на ремешке, заложил руки за спину и подходит к нам <span class="pg" id="p-205">с. 205</span>Что-то начал спрашивать, а что он спрашивает — не знаем. <span class="pen">на полях: «см. стр. 160»</span> Я головой покрутил в знак того, что не понимаю, он засмеялся и от нас отошёл. Спустя <s>некоторое время</s> несколько минут приходит с ним второй полицейский. Начинают спрашивать: — Полыш?<br>Я отвечаю: — Нет, русские</p>
 <p>— Да, да русские, хорошо. <span class="pen">на полях: «стр. 160, 10 строка»</span> Я показал бумажку, где был записан адрес, он прочел и отдал мне обратно. Также взял и Верин адрес, — посмотрел и ушёл от нас... В скором времени приходит, показывает рукой: — Каман (Coman!)¹</p>
 <p class="fn">¹ Coman! — пойдём!.. <span class="pen">сноска автора; англ. come on</span></p>
@@ -849,6 +890,47 @@ footer a{color:#1c3a8a;text-decoration:underline;text-underline-offset:4px}foote
  <p>Записи уриваються в Клівленді: автор винайняв кімнату, купив костюм і шукає роботу. На цьому записи в зошитах закінчуються. Неясні місця розшифровки ще уточнюються.</p>
  <div class="row"><span>Родинний архів</span><a href="#">↑ Нагору</a></div>
 </footer>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Перегляд фото" lang="uk"><button class="x" aria-label="Закрити">×</button><button class="pv" aria-label="Попереднє фото">‹</button><img alt=""><p></p><button class="nx" aria-label="Наступне фото">›</button></div>
+<div class="toast" id="toast" hidden lang="uk"></div>
 <script>{const v=document.querySelector('.ph video');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}</script>
+<script>
+(()=>{
+/* gallery */
+const zs=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('p');let cur=0,last=null;
+const open=i=>{const list=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);cur=(i+list.length)%list.length;const a=list[cur];li.src=a.href;li.alt=a.dataset.cap;lc.innerHTML=a.closest('figure').querySelector('figcaption').innerHTML;lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.x').focus()};
+const close=()=>{lb.hidden=true;li.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
+document.addEventListener('click',e=>{const a=e.target.closest('a.zoom');if(!a)return;e.preventDefault();last=a;const list=[...document.querySelectorAll('a.zoom')].filter(x=>!x.closest('figure').hidden);open(list.indexOf(a))});
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>open(cur-1);lb.querySelector('.nx').onclick=()=>open(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+
+/* current section in nav */
+const nav=document.querySelector('nav.toc .scroll'),links=[...nav.querySelectorAll('a')];
+const heads=[...document.querySelectorAll('main h2[id]')];
+const navIds=links.map(a=>a.getAttribute('href').slice(1));
+let onLink=null;
+const spy=()=>{let id=null;for(const h of heads){if(h.getBoundingClientRect().top<120){if(navIds.includes(h.id))id=h.id}else break}
+ const a=id?links[navIds.indexOf(id)]:null;if(a===onLink)return;onLink&&(onLink.classList.remove('on'),onLink.removeAttribute('aria-current'));onLink=a;
+ if(a){a.classList.add('on');a.setAttribute('aria-current','true');const l=a.offsetLeft,r=l+a.offsetWidth;if(l<nav.scrollLeft+80||r>nav.scrollLeft+nav.clientWidth)nav.scrollTo({left:l-80,behavior:'smooth'})}};
+let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{spy();tk=false})}},{passive:true});spy();
+
+/* bookmark */
+const KEY='emigrant-bookmark';const ps=[...document.querySelectorAll('main .col > p')].filter(p=>p.textContent.trim().length>30);
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}},set(v){try{v?localStorage.setItem(KEY,JSON.stringify(v)):localStorage.removeItem(KEY)}catch(e){}}};
+const ic='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
+const icOn='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
+const toast=document.getElementById('toast');let tt;const say=m=>{toast.textContent=m;toast.hidden=false;clearTimeout(tt);tt=setTimeout(()=>toast.hidden=true,2200)};
+const resume=document.getElementById('resume');
+const K=new Map(ps.map(p=>[p,p.textContent.replace(/\s+/g,' ').trim().slice(0,60)]));const key=p=>K.get(p);
+const find=m=>{if(!m)return null;let p=ps[m.i];if(p&&key(p)===m.k)return p;return ps.find(x=>key(x)===m.k)||p||null};
+const paint=()=>{const m=store.get();const mp=find(m);ps.forEach(p=>{const on=p===mp;p.classList.toggle('mark',on);const b=p.querySelector(':scope>.bm');b.innerHTML=on?icOn:ic;b.setAttribute('aria-label',on?'Прибрати позначку':'Позначити: тут я зупинився');b.title=b.getAttribute('aria-label');const t=p.querySelector(':scope>.mk');if(on&&!t){p.insertAdjacentHTML('afterbegin','<span class="mk" lang="uk">Тут я зупинився</span>')}else if(!on&&t)t.remove()});resume.hidden=!mp};
+ps.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='bm';b.lang='uk';p.prepend(b);
+ b.addEventListener('click',e=>{e.stopPropagation();const m=store.get();if(find(m)===p){store.set(null);say('Позначку прибрано')}else{store.set({i,k:key(p)});say('Позначку збережено в цьому браузері')}paint()});
+ p.addEventListener('click',e=>{if(e.target.closest('a,button'))return;ps.forEach(x=>x!==p&&x.classList.remove('tap'));p.classList.toggle('tap')})});
+resume.addEventListener('click',e=>{e.preventDefault();const p=find(store.get());p&&p.scrollIntoView({block:'center',behavior:'smooth'})});
+paint();
+})();
+</script>
 </body>
 </html>
