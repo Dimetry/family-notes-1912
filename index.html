@@ -6,14 +6,27 @@
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="googlebot" content="noindex, nofollow, noarchive">
 
+<script>try{var s=localStorage.getItem("emigrant-theme");if(s)document.documentElement.dataset.theme=s}catch(e){}</script>
+<meta property="og:type" content="article">
+<meta property="og:title" content="«Эмигрант». Щоденник Каленика Дибкалюка, 1912">
+<meta property="og:description" content="Спогади про дорогу з Адамівки на Київщині через Лібаву й Атлантику до Клівленда. Розшифровка двох зошитів, карта шляху й фото епохи.">
+<meta property="og:image" content="https://dimetry.github.io/family-notes-1912/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://dimetry.github.io/family-notes-1912/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Спогади Каленика Никитовича Дибкалюка про дорогу з Київщини до Америки, 1912.">
 <title>Эмигрант. Дневник</title>
 <meta name="claude:search" content="Расшифровка рукописных воспоминаний «Эмигрант» о пути из Киевской губернии в Америку: село, сборы, порт Либава, пароход «Россия», океан, Нью-Йорк и Кливленд. Страница свёрстана как старинная газета: крупный заголовок, линейки, сканы рукописи вместо фотографий, номера страниц тетради мелким шрифтом. Семейный дневник, мемуары эмигранта начала XX века.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap&subset=cyrillic" rel="stylesheet">
 <style>
-:root{--bg:#eeede9;--ink:#141414;--mute:#6a6a66;--rule:#141414;--q:#9b2b22}
-body{color-scheme:light;margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "PT Serif",Georgia,"Times New Roman",serif;overflow-x:clip}
+:root{--bg:#eeede9;--ink:#141414;--mute:#6a6a66;--rule:#141414;--q:#9b2b22;--paper2:#e9e6de;--hover:#e4e1d9;--line2:#b9b8b2;--soft:#cfcdc6;--ocean:#7d796e;--sea:#1c3a8a;--on:#dcd8cd;--grat:#d9d5cb;--ph:#d9cfbf;--land:#d8d2c2;--landst:#a39d8e;--sub:#4d4a43;--invfg:#fff;--frame:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1a1916;--ink:#e9e4d8;--mute:#a39e91;--rule:#e9e4d8;--q:#e8857a;--paper2:#22211d;--hover:#2d2b26;--line2:#4b4841;--soft:#5d594f;--ocean:#8d887b;--sea:#86a6ff;--on:#37342d;--grat:#2c2b26;--ph:#2a2722;--land:#3a372f;--landst:#5f5a50;--sub:#c4bead;--invfg:#1a1916;--frame:#2a2822;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1a1916;--ink:#e9e4d8;--mute:#a39e91;--rule:#e9e4d8;--q:#e8857a;--paper2:#22211d;--hover:#2d2b26;--line2:#4b4841;--soft:#5d594f;--ocean:#8d887b;--sea:#86a6ff;--on:#37342d;--grat:#2c2b26;--ph:#2a2722;--land:#3a372f;--landst:#5f5a50;--sub:#c4bead;--invfg:#1a1916;--frame:#2a2822;color-scheme:dark}
+.thm{background:none;border:1px solid var(--rule);color:var(--ink);font:600 13px/1 system-ui,-apple-system,sans-serif;padding:7px 10px;cursor:pointer;min-height:32px}
+.thm:hover{background:var(--hover)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "PT Serif",Georgia,"Times New Roman",serif;overflow-x:clip}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
@@ -34,7 +47,7 @@ img{max-width:100%;height:auto;display:block}
 .meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);padding:8px 0;border-bottom:1px solid var(--rule)}
 </style>
 <header class="mast wrap" lang="uk">
- <div class="top"><span>Родинний архів</span><span>Спогади · 1912</span></div>
+ <div class="top"><span>Родинний архів</span><span style="display:flex;gap:14px;align-items:center">Спогади · 1912 <button type="button" class="thm" id="thm" aria-label="Тема оформлення">Тема: авто</button></span></div>
  <h1 lang="ru">Эмигрант</h1>
  <p class="sub">Спогади Каленика Никитовича Дибкалюка про дорогу з Київщини до Америки</p>
  <div class="line"></div>
@@ -44,45 +57,45 @@ img{max-width:100%;height:auto;display:block}
 <style>
 .lead{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);align-items:start;gap:clamp(22px,4vw,48px);padding:30px 0 34px;border-bottom:1px solid var(--rule)}
 .lead figure{margin:0}
-.lead .ph{position:relative;aspect-ratio:540/772;overflow:hidden;background:#d9cfbf;border:1px solid var(--rule)}
+.lead .ph{position:relative;aspect-ratio:540/772;overflow:hidden;background:var(--ph);border:1px solid var(--rule)}
 .lead .ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .lead figcaption,figure figcaption{font-size:13px;color:var(--mute);margin-top:6px}
 .lead h2{font-size:clamp(30px,3.8vw,46px);line-height:1.1;font-weight:800;margin:0 0 18px}
 .lead p{text-align:justify;hyphens:auto;margin:0 0 14px;font-size:17px}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:22px 0 0;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule)}
-.facts div{padding:12px 12px 12px 0}.facts div+div{padding-left:14px;border-left:1px solid #b9b8b2}
+.facts div{padding:12px 12px 12px 0}.facts div+div{padding-left:14px;border-left:1px solid var(--line2)}
 .facts dt{font:900 clamp(26px,3vw,36px)/1 "Playfair Display",Georgia,serif}
 .facts dd{margin:6px 0 0;font-size:14px;line-height:1.35;color:var(--mute)}
-.resume{display:inline-block;margin:20px 0 0;font:700 16px/1.2 "Playfair Display",Georgia,serif;color:#fff;background:var(--ink);padding:12px 16px;text-decoration:none}
-.resume:hover{background:#3a3a3a}.resume[hidden]{display:none}
+.resume{display:inline-block;margin:20px 0 0;font:700 16px/1.2 "Playfair Display",Georgia,serif;color:var(--invfg);background:var(--ink);padding:12px 16px;text-decoration:none}
+.resume:hover{background:var(--mute)}.resume[hidden]{display:none}
 @media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}.lead figure{max-width:400px}}
 .route{padding-top:30px;padding-bottom:36px;border-bottom:6px solid var(--rule)}
 .route .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin:0 0 14px}
 .route h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin:0}
 .route .hd p{margin:0;color:var(--mute);font-size:14px}
-.mapbox{overflow-x:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:#e9e6de}
+.mapbox{overflow-x:auto;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--paper2)}
 .map{display:block;width:100%;min-width:760px;height:auto}
-.map .grat{fill:none;stroke:#d9d5cb;stroke-width:.6}
-.map .land{fill:#d8d2c2;stroke:#a39d8e;stroke-width:.6}
-.map .rt{fill:none;stroke:#141414;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.map .grat{fill:none;stroke:var(--grat);stroke-width:.6}
+.map .land{fill:var(--land);stroke:var(--landst);stroke-width:.6}
+.map .rt{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .map .rail{stroke-dasharray:9 5}
-.map .sea{stroke-dasharray:2 7;stroke:#1c3a8a;stroke-width:3}
-.map .lead{stroke:#141414;stroke-width:1.2}.map .dot{fill:#141414}
-.map circle{fill:#141414;stroke:#e9e6de;stroke-width:2.5}
-.map .n{fill:#fff;font:700 13px Georgia,serif;text-anchor:middle;pointer-events:none}
-.map .lab{font:800 17px "Playfair Display",Georgia,serif;fill:#141414;paint-order:stroke;stroke:#e9e6de;stroke-width:4px;stroke-linejoin:round}
-.map .ocean{font:italic 15px "PT Serif",Georgia,serif;letter-spacing:.3em;fill:#7d796e;text-anchor:middle}
-.map .sub{font:italic 13px "PT Serif",Georgia,serif;fill:#4d4a43;paint-order:stroke;stroke:#e9e6de;stroke-width:4px;stroke-linejoin:round}
-.map .cont{font:italic 13px "PT Serif",Georgia,serif;fill:#7d796e;text-anchor:middle}
-.map a.stop{cursor:pointer}.map a.stop:hover circle,.map a.stop:focus circle{fill:#55534d}
+.map .sea{stroke-dasharray:2 7;stroke:var(--sea);stroke-width:3}
+.map .lead{stroke:var(--ink);stroke-width:1.2}.map .dot{fill:var(--ink)}
+.map circle{fill:var(--ink);stroke:var(--paper2);stroke-width:2.5}
+.map .n{fill:var(--invfg);font:700 13px Georgia,serif;text-anchor:middle;pointer-events:none}
+.map .lab{font:800 17px "Playfair Display",Georgia,serif;fill:var(--ink);paint-order:stroke;stroke:var(--paper2);stroke-width:4px;stroke-linejoin:round}
+.map .ocean{font:italic 15px "PT Serif",Georgia,serif;letter-spacing:.3em;fill:var(--ocean);text-anchor:middle}
+.map .sub{font:italic 13px "PT Serif",Georgia,serif;fill:var(--sub);paint-order:stroke;stroke:var(--paper2);stroke-width:4px;stroke-linejoin:round}
+.map .cont{font:italic 13px "PT Serif",Georgia,serif;fill:var(--ocean);text-anchor:middle}
+.map a.stop{cursor:pointer}.map a.stop:hover circle,.map a.stop:focus circle{fill:var(--mute)}
 .key{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:8px 0 0}
-.key i{display:inline-block;width:28px;vertical-align:middle;margin-right:6px;border-top:3px dashed var(--ink)}.key i.s{border-top:3px dotted #1c3a8a}
+.key i{display:inline-block;width:28px;vertical-align:middle;margin-right:6px;border-top:3px dashed var(--ink)}.key i.s{border-top:3px dotted var(--sea)}
 .legs{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
-.legs li{padding:14px 16px 14px 0;border-bottom:1px solid #b9b8b2}
-.legs li:nth-child(3n+2),.legs li:nth-child(3n+3){padding-left:16px;border-left:1px solid #b9b8b2}
+.legs li{padding:14px 16px 14px 0;border-bottom:1px solid var(--line2)}
+.legs li:nth-child(3n+2),.legs li:nth-child(3n+3){padding-left:16px;border-left:1px solid var(--line2)}
 .legs a{color:inherit;text-decoration:none;display:block;cursor:pointer}
 .legs .w{font:800 17px/1.2 "Playfair Display",Georgia,serif;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-.legs a{border-radius:2px}.legs li:hover{background:#e4e1d9}
+.legs a{border-radius:2px}.legs li:hover{background:var(--hover)}
 .legs .km{display:block;font:900 26px/1.1 "Playfair Display",Georgia,serif;margin:8px 0 2px}
 .legs .km small{font:400 13px "PT Serif",Georgia,serif;color:var(--mute);margin-left:4px}
 .legs .t{display:block;font-size:14.5px;line-height:1.4}
@@ -138,10 +151,10 @@ img{max-width:100%;height:auto;display:block}
 .layout{position:relative}
 .toc h2{font:800 20px/1.2 "Playfair Display",Georgia,serif;margin:0 0 10px;padding-bottom:10px;border-bottom:3px solid var(--rule)}
 .toc ol{list-style:none;margin:0;padding:0}
-.toc li a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 8px;color:var(--ink);text-decoration:none;font:700 15px/1.25 "Playfair Display",Georgia,serif;border-bottom:1px solid #cfcdc6;cursor:pointer}
+.toc li a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 8px;color:var(--ink);text-decoration:none;font:700 15px/1.25 "Playfair Display",Georgia,serif;border-bottom:1px solid var(--soft);cursor:pointer}
 .toc li a span{font:12px/1 system-ui,-apple-system,sans-serif;color:var(--mute)}
-.toc li a:hover{background:#e4e1d9}
-.toc li a.on{background:#dcd8cd}
+.toc li a:hover{background:var(--hover)}
+.toc li a.on{background:var(--on)}
 .toc li.nb a{margin-top:14px;border-top:3px solid var(--rule);font-weight:900}
 .toc a:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 .tocx,.tocbtn,.tocbg{display:none}
@@ -155,8 +168,8 @@ img{max-width:100%;height:auto;display:block}
  .tocx{display:flex;position:absolute;top:10px;right:8px;width:44px;height:44px;align-items:center;justify-content:center;font:28px/1 system-ui,sans-serif;background:none;border:0;color:var(--ink);cursor:pointer}
  .toc h2{padding-right:44px}
  .tocbg{display:block;position:fixed;inset:0;z-index:29;background:rgba(20,20,20,.45)}.tocbg[hidden]{display:none}
- .tocbtn{display:flex;align-items:center;gap:10px;position:fixed;z-index:20;left:12px;bottom:12px;max-width:calc(100vw - 24px);min-height:46px;padding:0 16px;background:var(--ink);color:#fff;border:0;font:700 15px/1.2 "Playfair Display",Georgia,serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)}
- .tocbtn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:400;font-family:"PT Serif",Georgia,serif;color:#cfcdc6}
+ .tocbtn{display:flex;align-items:center;gap:10px;position:fixed;z-index:20;left:12px;bottom:12px;max-width:calc(100vw - 24px);min-height:46px;padding:0 16px;background:var(--ink);color:var(--invfg);border:0;font:700 15px/1.2 "Playfair Display",Georgia,serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+ .tocbtn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:400;font-family:"PT Serif",Georgia,serif;color:var(--soft)}
  .tocbtn[hidden]{display:none}
 }
 main .col{max-width:700px;margin:0 auto;padding:10px 0 60px}
@@ -168,11 +181,11 @@ main h2.nb{text-align:center;font-weight:900;font-size:clamp(40px,7vw,72px);bord
 div.pg{display:block;margin:10px 0;vertical-align:baseline;font-size:12px}
 .pen{color:var(--mute);font-style:italic;font-size:.92em}
 main p.note{font-size:14px;color:var(--mute);text-align:left}
-main p.fn{font-size:14px;color:var(--mute);border-top:1px solid #b9b8b2;padding-top:6px;text-align:left}
+main p.fn{font-size:14px;color:var(--mute);border-top:1px solid var(--line2);padding-top:6px;text-align:left}
 main s{color:var(--mute)}
 .fig{width:min(260px,44%);margin:6px 0 14px;position:relative;z-index:2}
 .fig.r{float:right;margin-left:22px}.fig.l{float:left;margin-right:22px}
-.fig a.zoom{display:block;position:relative;cursor:zoom-in;border:1px solid var(--rule);background:#fff;padding:4px}
+.fig a.zoom{display:block;position:relative;cursor:zoom-in;border:1px solid var(--rule);background:var(--frame);padding:4px}
 .fig a.zoom img{width:100%;height:auto}
 .fig a.zoom::after{content:"⤢";position:absolute;right:8px;bottom:8px;width:28px;height:28px;font:16px/28px system-ui,sans-serif;text-align:center;background:rgba(20,20,20,.78);color:#fff}
 .fig a.zoom:hover{outline:2px solid var(--ink)}
@@ -196,9 +209,9 @@ p.mark{box-shadow:-14px 0 0 -10px var(--ink)}
 p.mark>.bm{opacity:1;color:var(--ink)}
 .mk{display:block;font:700 12px/1.2 system-ui,-apple-system,sans-serif;color:var(--ink);margin:0 0 4px;letter-spacing:.02em;text-transform:uppercase}
 @media(max-width:820px){.bm{left:auto;right:-6px;top:-30px}main .col p:hover>.bm{opacity:0}p.tap>.bm,p.mark>.bm{opacity:1}}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;font-size:15px;z-index:40}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--invfg);padding:10px 16px;font-size:15px;z-index:40}
 .toast[hidden]{display:none}
-.letter{margin:34px 0;padding:22px clamp(14px,3vw,28px);background:#e3e1da;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule)}
+.letter{margin:34px 0;padding:22px clamp(14px,3vw,28px);background:var(--paper2);border-top:3px solid var(--rule);border-bottom:1px solid var(--rule)}
 .letter h3{font-size:26px;font-weight:800;margin:0 0 12px}
 .letter p{text-align:left;font-size:15.5px}
 </style>
@@ -943,7 +956,7 @@ p.mark>.bm{opacity:1;color:var(--ink)}
 footer{border-top:1px solid var(--rule)}
 footer .row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0 34px;font:700 16px/1.3 "Playfair Display",Georgia,serif}
 footer p{font:15px/1.55 "PT Serif",Georgia,serif;color:var(--mute);margin:14px 0 0;max-width:700px}
-footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}footer a:hover{background:#e4e1d9}
+footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}footer a:hover{background:var(--hover)}
 </style>
 <footer class="wrap" lang="uk">
  <p>Записи уриваються в Клівленді: автор винайняв кімнату, купив костюм і шукає роботу. На цьому записи в зошитах закінчуються. Неясні місця розшифровки ще уточнюються.</p>
@@ -954,6 +967,10 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}fo
 <script>{const v=document.querySelector('.ph video');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}</script>
 <script>
 (()=>{
+/* theme */
+{const b=document.getElementById('thm'),L={auto:'Тема: авто',light:'Тема: світла',dark:'Тема: темна'},N={auto:'light',light:'dark',dark:'auto'};
+ let cur=document.documentElement.dataset.theme||'auto';b.textContent=L[cur];
+ b.onclick=()=>{cur=N[cur];if(cur==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=cur;b.textContent=L[cur];try{cur==='auto'?localStorage.removeItem('emigrant-theme'):localStorage.setItem('emigrant-theme',cur)}catch(e){}}}
 /* gallery */
 const zs=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);
 const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('p');let cur=0,last=null;
