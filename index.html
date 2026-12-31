@@ -150,7 +150,7 @@ img{max-width:100%;height:auto;display:block}
   <li><a href="#ch-135"><span class="w">4 → 5 · Данія → Галіфакс</span><span class="t">Океан, качка й шторм. <q>Уже вторая неделя как мы находимся в море.</q> У Галіфаксі стоянка цілу добу.</span></a></li>
   <li><a href="#ch-165"><span class="w">5 → 6 → 7 · Нью-Йорк → Клівленд</span><span class="t">Нью-Йорк на третю добу після Галіфакса. Потім поїзд о 4 вечора, і вночі він уже в Клівленді.</span></a></li>
  </ol>
- <p class="draft" role="note">Це чернетка розшифровки. Текст передано так, як написав автор: його слова, українські звороти й правопис. Слова, <span class="q">підкреслені пунктиром</span>, не вдалося розібрати точно, тому вони можуть бути прочитані з помилками. Дрібні сірі позначки «с.» показують, де в зошиті починається нова сторінка.</p>
+ <p class="draft" role="note">Це чернетка розшифровки. Текст передано так, як написав автор: його слова, українські звороти й правопис. Слова, <span class="q">підкреслені пунктиром</span>, не вдалося розібрати точно, тому вони можуть бути прочитані з помилками. Натисніть на таке слово, щоб побачити, як воно написане в зошиті.</p>
 </section>
 
 <style>
@@ -209,8 +209,15 @@ main h2,main h2.nb,.letter{clear:both}
 @media(max-width:480px){.fig:not(.w){width:46%}.fig.r{margin-left:14px}.fig.l{margin-right:14px}}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 64px 20px}
 .lb[hidden]{display:none}
-.lb img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;object-fit:contain}
-.lb p{color:#ddd;font-size:15px;margin:12px 0 0;text-align:center;max-width:70ch}
+.lb img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;object-fit:contain;cursor:zoom-in}
+.lb .sc{max-width:100%;max-height:calc(100vh - 140px);overflow:auto;-webkit-overflow-scrolling:touch;display:flex}
+.lb.zm .sc{width:100%;height:calc(100vh - 140px)}
+.lb.zm img{max-width:none;max-height:none;width:auto;flex:none;min-width:auto;cursor:zoom-out;margin:auto}
+.lb .hint{color:#aaa;font:13px system-ui,sans-serif;margin:8px 0 0}
+.totop{display:block;font:600 13px/1.2 system-ui,-apple-system,sans-serif;color:var(--mute);text-decoration:none;padding:6px 10px;margin:0 0 6px}
+.totop:hover{color:var(--ink)}
+@media(max-width:760px){.mapbox::after{content:"← гортайте карту →";display:block;position:sticky;left:0;text-align:center;font:12px system-ui,sans-serif;color:var(--mute);padding:4px 0 6px}}
+.lb p a{color:#fff}.lb p{color:#ddd;font-size:15px;margin:12px 0 0;text-align:center;max-width:70ch}
 .lb button{position:absolute;background:none;border:0;color:#fff;font:32px/1 system-ui,sans-serif;width:52px;height:52px;cursor:pointer}
 .lb button:hover{background:rgba(255,255,255,.15)}
 .lb .x{top:8px;right:8px}.lb .pv{left:6px;top:50%;margin-top:-26px}.lb .nx{right:6px;top:50%;margin-top:-26px}
@@ -230,7 +237,7 @@ p.mark>.bm{opacity:1;color:var(--q)}.bm:hover{color:var(--q)}
 .letter p{text-align:left;font-size:15.5px}
 </style>
 <div class="wrap layout">
-<nav class="toc" id="toc" aria-label="Розділи" lang="uk"><button type="button" class="tocx" aria-label="Закрити розділи">×</button><h2>Розділи</h2><ol><li><a href="#ch-1">Путь к осуществлению мечты</a></li><li><a href="#ch-13">Молодёжный вечер</a></li><li><a href="#ch-32">Разговор у мельницы</a></li><li><a href="#ch-44">Должники Клепацкого</a></li><li><a href="#ch-57">Приезд Кузьмы</a></li><li><a href="#ch-69">Подготовка к отъезду</a></li><li><a href="#ch-89">Посещение Кузьмы</a></li><li><a href="#ch-93">Исповедь</a></li><li><a href="#ch-109">Прощание с друзьями</a></li><li><a href="#ch-117">Либава</a></li><li><a href="#ch-125">Посадка на пароход «Россия»</a></li><li><a href="#ch-135">Океан</a></li><li><a href="#ch-155">Случай на пароходе</a></li><li><a href="#ch-160">Галифакс</a></li><li><a href="#ch-165">Статуя Свободы</a></li><li><a href="#ch-167">Нью-Йорк</a></li><li><a href="#ch-180">Поезд на Кливленд</a></li><li class="nb" lang="uk"><a href="#nb2">Зошит другий</a></li><li><a href="#ch-203">Встреча с Кливлендом</a></li><li><a href="#ch-207">Встреча</a></li><li><a href="#ch-211">Первые впечатления</a></li></ol></nav>
+<nav class="toc" id="toc" aria-label="Розділи" lang="uk"><button type="button" class="tocx" aria-label="Закрити розділи">×</button><h2>Розділи</h2><a href="#" class="totop" id="totop">↑ На початок</a><ol><li><a href="#ch-1">Путь к осуществлению мечты</a></li><li><a href="#ch-13">Молодёжный вечер</a></li><li><a href="#ch-32">Разговор у мельницы</a></li><li><a href="#ch-44">Должники Клепацкого</a></li><li><a href="#ch-57">Приезд Кузьмы</a></li><li><a href="#ch-69">Подготовка к отъезду</a></li><li><a href="#ch-89">Посещение Кузьмы</a></li><li><a href="#ch-93">Исповедь</a></li><li><a href="#ch-109">Прощание с друзьями</a></li><li><a href="#ch-117">Либава</a></li><li><a href="#ch-125">Посадка на пароход «Россия»</a></li><li><a href="#ch-135">Океан</a></li><li><a href="#ch-155">Случай на пароходе</a></li><li><a href="#ch-160">Галифакс</a></li><li><a href="#ch-165">Статуя Свободы</a></li><li><a href="#ch-167">Нью-Йорк</a></li><li><a href="#ch-180">Поезд на Кливленд</a></li><li class="nb" lang="uk"><a href="#nb2">Зошит другий</a></li><li><a href="#ch-203">Встреча с Кливлендом</a></li><li><a href="#ch-207">Встреча</a></li><li><a href="#ch-211">Первые впечатления</a></li></ol></nav>
 <main><div class="col">
 <h2 id="ch-1">Путь к осуществлению мечты</h2>
 <figure class="fig r" lang="uk"><a href="recon_village.jpg" class="zoom" data-cap="Село на Київщині пізньої осені, якою автор її залишив. Відтворене зображення (ШІ), не справжнє фото."><img src="recon_village_s.jpg" alt="Село на Київщині пізньої осені, якою автор її залишив. Відтворене зображення (ШІ), не справжнє фото." loading="lazy"></a><figcaption>Село на Київщині пізньої осені, якою автор її залишив. <i>Відтворене зображення (ШІ), не справжнє фото.</i></figcaption></figure><p><!--с. 1--><span class="pg" id="p-1"></span>В ноябре месяце 1912 года задумал я уехать на заработки в Америку.</p>
@@ -963,7 +970,7 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}fo
  <p>Записи уриваються в Клівленді: автор винайняв кімнату, купив костюм і шукає роботу. На цьому записи в зошитах закінчуються. Неясні місця розшифровки ще уточнюються.</p>
  <div class="row"><span>Родинний архів · оцифрував і впорядкував Дмитро Ющенко, правнук автора</span><a href="#">↑ Нагору</a></div>
 </footer>
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Перегляд фото" lang="uk"><button class="x" aria-label="Закрити">×</button><img alt=""><p></p></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Перегляд фото" lang="uk"><button class="x" aria-label="Закрити">×</button><div class="sc"><img alt=""></div><p></p><span class="hint" lang="uk">Натисніть на фото, щоб збільшити</span></div>
 <div class="toast" id="toast" hidden lang="uk"></div>
 <script>{const v=document.querySelector('.ph video');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}</script>
 <script>
@@ -993,9 +1000,9 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}fo
 const zs=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);
 const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('p');let cur=0,last=null;
 const open=i=>{const list=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);cur=(i+list.length)%list.length;const a=list[cur];li.src=a.href;li.alt=a.dataset.cap;lc.innerHTML=a.closest('figure').querySelector('figcaption').innerHTML;lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.x').focus()};
-const close=()=>{lb.hidden=true;li.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
+const close=()=>{lb.classList.remove('zm');lb.querySelector('.hint').textContent='Натисніть на фото, щоб збільшити';lb.hidden=true;li.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
 document.addEventListener('click',e=>{const a=e.target.closest('a.zoom');if(!a)return;e.preventDefault();last=a;const list=[...document.querySelectorAll('a.zoom')].filter(x=>!x.closest('figure').hidden);open(list.indexOf(a))});
-lb.querySelector('.x').onclick=close;
+lb.querySelector('.x').onclick=close;li.addEventListener('click',e=>{e.stopPropagation();const on=lb.classList.toggle('zm');lb.querySelector('.hint').textContent=on?'Гортайте фото. Натисніть ще раз, щоб зменшити':'Натисніть на фото, щоб збільшити';if(on){const sc=lb.querySelector('.sc');const r=li.getBoundingClientRect();requestAnimationFrame(()=>{sc.scrollLeft=(sc.scrollWidth-sc.clientWidth)/2;sc.scrollTop=(sc.scrollHeight-sc.clientHeight)/2})}});
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close()});
 
@@ -1011,7 +1018,7 @@ const spy=()=>{let id=null;for(const h of heads){if(h.getBoundingClientRect().to
 let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{spy();tk=false})}},{passive:true});spy();
 const openToc=o=>{toc.classList.toggle('open',o);bg.hidden=!o;btn.setAttribute('aria-expanded',o);if(o){(onLink||links[0]).focus({preventScroll:true})}};
 btn.onclick=()=>openToc(true);bg.onclick=()=>openToc(false);toc.querySelector('.tocx').onclick=()=>{openToc(false);btn.focus()};
-links.forEach(a=>a.addEventListener('click',()=>{if(toc.classList.contains('open'))openToc(false)}));
+links.forEach(a=>a.addEventListener('click',()=>{if(toc.classList.contains('open'))openToc(false)}));document.getElementById('totop').addEventListener('click',e=>{e.preventDefault();if(toc.classList.contains('open'))openToc(false);scrollTo({top:0,behavior:'smooth'})});{const mb=document.querySelector('.mapbox');if(mb&&mb.scrollWidth>mb.clientWidth)mb.scrollLeft=mb.scrollWidth}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toc.classList.contains('open')){openToc(false);btn.focus()}});
 
 /* bookmark */
