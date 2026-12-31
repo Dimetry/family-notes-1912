@@ -963,7 +963,7 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}fo
  <p>Записи уриваються в Клівленді: автор винайняв кімнату, купив костюм і шукає роботу. На цьому записи в зошитах закінчуються. Неясні місця розшифровки ще уточнюються.</p>
  <div class="row"><span>Родинний архів · оцифрував і впорядкував Дмитро Ющенко, правнук автора</span><a href="#">↑ Нагору</a></div>
 </footer>
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Перегляд фото" lang="uk"><button class="x" aria-label="Закрити">×</button><button class="pv" aria-label="Попереднє фото">‹</button><img alt=""><p></p><button class="nx" aria-label="Наступне фото">›</button></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Перегляд фото" lang="uk"><button class="x" aria-label="Закрити">×</button><img alt=""><p></p></div>
 <div class="toast" id="toast" hidden lang="uk"></div>
 <script>{const v=document.querySelector('.ph video');if(v&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}}</script>
 <script>
@@ -995,9 +995,9 @@ const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySel
 const open=i=>{const list=[...document.querySelectorAll('a.zoom')].filter(a=>!a.closest('figure').hidden);cur=(i+list.length)%list.length;const a=list[cur];li.src=a.href;li.alt=a.dataset.cap;lc.innerHTML=a.closest('figure').querySelector('figcaption').innerHTML;lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.x').focus()};
 const close=()=>{lb.hidden=true;li.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
 document.addEventListener('click',e=>{const a=e.target.closest('a.zoom');if(!a)return;e.preventDefault();last=a;const list=[...document.querySelectorAll('a.zoom')].filter(x=>!x.closest('figure').hidden);open(list.indexOf(a))});
-lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=()=>open(cur-1);lb.querySelector('.nx').onclick=()=>open(cur+1);
+lb.querySelector('.x').onclick=close;
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
-document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close()});
 
 /* current section in sidebar */
 const toc=document.getElementById('toc'),links=[...toc.querySelectorAll('ol a')],btn=document.getElementById('tocbtn'),bg=document.getElementById('tocbg'),curEl=document.getElementById('tocCur');
